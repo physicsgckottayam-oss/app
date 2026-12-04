@@ -53,19 +53,6 @@ Keep the following files in the same directory (typically the repository root). 
 
 Download or clone the repository, keep the HTML files together, and open `index.html` in a modern web browser. No installation or internet connection is needed for local use.
 
-## Publish with GitHub Pages
-
-If GitHub Pages is already enabled, replace the old `index.html` with the new laboratory home page, add `README.md` and the six experiment files, and commit the changes to the existing publishing branch and folder.
-
-For a new setup:
-
-1. Upload all eight files to the repository root and commit them.
-2. Open **Settings → Pages** in the repository.
-3. Under **Build and deployment**, select **Deploy from a branch**.
-4. Select the branch containing the files (for example, `main`) and **/ (root)** as the folder, then select **Save**.
-5. Use the deployment URL displayed in the Pages settings to open the laboratory.
-
-If your repository already publishes from another directory, such as `/docs`, place all eight files in that directory instead (the repository README may also be kept at the repository root).
 
 ## Educational note
 
