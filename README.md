@@ -2,7 +2,7 @@
 
 A collection of six browser-based physics experiments on semiconductor, dielectric and magnetic materials. The virtual laboratory is intended for physics practical learning, revision and demonstration.
 
-**[Open the Virtual Physics Laboratory](index.html)**
+**[Open the Virtual Physics Laboratory]([index.html](https://physicsgckottayam-oss.github.io/app/))**
 
 When this repository is published using GitHub Pages, its `index.html` serves as the laboratory home page. Open the Pages deployment URL (available under **Settings → Pages**) to run the simulations rather than viewing their source files on GitHub.
 
